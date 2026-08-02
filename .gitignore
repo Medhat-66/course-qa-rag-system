@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Vector database artifacts
+vector_db/*.faiss
+vector_db/*.pkl
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Exports
+exported_answer.pdf
+
+# Data (keep folder structure but not private course docs — comment out if you want to version them)
+# data/**/*.pdf
+# data/**/*.docx
